@@ -1,0 +1,93 @@
+
+/* fonts from google */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding:0 ;
+}
+
+body{
+   font-family: "Roboto", sans-serif; 
+    background-color: #f4f4f4;
+   padding: 20px;
+
+}
+
+h1{
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+
+.product-containar{
+    display: flex;
+    gap: 15px;
+    justify-content: space-between;
+    max-width: 1200px;
+    flex-wrap: wrap;
+}
+.product-card{
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    width:300px; 
+    border-radius: 8px;  /* card ar 4 cornar radias kore  */
+    box-shadow: 0px 4px 8px rgba(0, 0,0, 0.1);
+    overflow: hidden;
+    transition: transfrom 0.3s,box-shadow 0.3s ease;
+
+    
+}
+
+.product-image img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.product-details{
+ display: flex;
+ flex-direction: column;
+ justify-content: space-between;
+ padding: 20px;
+ flex-grow: 1;
+}
+
+.product-title{
+    font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.product-description{
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 15px;
+    flex-grow: 1;
+}
+
+.product-price{
+    font-size: 1.2rem;
+    color: #2ecc71;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.buy-button{
+    font-size: 1rem;
+    background-color: #3498db;
+    color: antiquewhite;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition:background-color 0.3s ease;
+}
+
+.buy-button :hover{
+    background-color: #43c2c9;
+
+}
+
